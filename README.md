@@ -1,192 +1,249 @@
-# papoi
-papoi
 
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Um convite para Isabelly ❤️</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Uma coisa pra te falar ❤️</title>
 
-<style>
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
+    <style>
+        * {
+            box-sizing: border-box;
+        }
 
-body {
-    min-height: 100vh;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    font-family: 'Segoe UI', sans-serif;
-    background: linear-gradient(135deg, #ffd6e7, #e8d5ff, #ffc9dc);
-    overflow: hidden;
-    padding: 20px;
-}
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #ffd6e7, #e8d5ff);
+            overflow: hidden;
+            padding: 20px;
+        }
 
-.card {
-    background: rgba(255,255,255,0.9);
-    max-width: 440px;
-    width: 100%;
-    padding: 40px 28px;
-    border-radius: 28px;
-    text-align: center;
-    box-shadow: 0 15px 45px rgba(180,90,140,0.2);
-    position: relative;
-    z-index: 2;
-}
+        .card {
+            background: white;
+            width: 100%;
+            max-width: 500px;
+            padding: 35px 25px;
+            border-radius: 25px;
+            text-align: center;
+            box-shadow: 0 10px 35px rgba(0, 0, 0, 0.12);
+            position: relative;
+            z-index: 1;
+        }
 
-.heart {
-    font-size: 55px;
-    animation: pulse 1.4s infinite;
-}
+        h1 {
+            color: #e75480;
+            font-size: 30px;
+            margin-bottom: 15px;
+        }
 
-h1 {
-    color: #d94f88;
-    margin: 18px 0;
-    font-size: 30px;
-}
+        p {
+            color: #555;
+            font-size: 17px;
+            line-height: 1.6;
+            margin-bottom: 18px;
+        }
 
-p {
-    color: #75566c;
-    line-height: 1.7;
-    margin-bottom: 18px;
-    font-size: 16px;
-}
+        .heart {
+            font-size: 45px;
+            animation: pulse 1.2s infinite;
+            margin-bottom: 15px;
+        }
 
-.phrase {
-    background: #fff0f6;
-    padding: 18px;
-    border-radius: 18px;
-    color: #bd467b;
-    font-weight: 600;
-    margin: 22px 0;
-}
+        @keyframes pulse {
+            0%, 100% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.2);
+            }
+        }
 
-h2 {
-    color: #d94f88;
-    font-size: 21px;
-    margin: 20px 0;
-}
+        .buttons {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 25px;
+            min-height: 50px;
+        }
 
-button {
-    border: none;
-    padding: 14px 22px;
-    border-radius: 30px;
-    font-size: 15px;
-    font-weight: bold;
-    cursor: pointer;
-    margin: 7px;
-    transition: 0.3s;
-}
+        button {
+            border: none;
+            border-radius: 30px;
+            padding: 13px 23px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.2s;
+        }
 
-button:hover {
-    transform: scale(1.06);
-}
+        .yes {
+            background: #e75480;
+            color: white;
+        }
 
-.yes {
-    background: #ed75a8;
-    color: white;
-}
+        .yes:hover {
+            background: #d63d6c;
+            transform: scale(1.07);
+        }
 
-.more {
-    background: #f2e3f7;
-    color: #a14e91;
-}
+        .more {
+            background: #f3e5f5;
+            color: #9b4d96;
+        }
 
-#response {
-    color: #d94f88;
-    font-weight: bold;
-    margin-top: 20px;
-    min-height: 45px;
-}
+        .more:hover {
+            background: #ead1ed;
+        }
 
-.floating {
-    position: absolute;
-    bottom: -30px;
-    animation: float 8s linear infinite;
-    opacity: 0.7;
-    z-index: 1;
-}
+        #message {
+            color: #e75480;
+            font-weight: bold;
+            margin-top: 25px;
+            font-size: 18px;
+        }
 
-@keyframes pulse {
-    50% { transform: scale(1.15); }
-}
+        .floating-heart {
+            position: fixed;
+            bottom: -30px;
+            color: rgba(231, 84, 128, 0.45);
+            font-size: 22px;
+            animation: floatUp 7s linear infinite;
+            pointer-events: none;
+        }
 
-@keyframes float {
-    to {
-        transform: translateY(-110vh) rotate(360deg);
-        opacity: 0;
-    }
-}
-</style>
+        @keyframes floatUp {
+            from {
+                transform: translateY(0);
+                opacity: 0;
+            }
+            20% {
+                opacity: 1;
+            }
+            to {
+                transform: translateY(-110vh);
+                opacity: 0;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .card {
+                padding: 28px 20px;
+            }
+
+            h1 {
+                font-size: 26px;
+            }
+
+            p {
+                font-size: 16px;
+            }
+        }
+    </style>
 </head>
 
 <body>
 
-<div class="card">
-    <div class="heart">💗</div>
+    <div class="card">
+        <div class="heart">❤️</div>
 
-    <h1>Oi, Isabelly!</h1>
+        <h1>Oi, Isabelly!</h1>
 
-    <p>
-        Eu tenho uma coisa para te falar...
-        E prometo que dessa vez não vou enrolar tanto. ❤️
-    </p>
+        <p>
+            Eu tenho uma coisa pra te falar...
+            E prometo que dessa vez não vou enrolar tanto. ❤️
+        </p>
 
-    <div class="phrase">
-        "É mais fácil tirar a cor de um suco de tomate
-        do que conversar com você, e é mais difícil ainda
-        conseguir sair com você..."
+        <p>
+            É mais fácil tirar a cor de um suco de tomate
+            do que conversar com você, e é mais difícil ainda
+            conseguir sair com você...
+        </p>
+
+        <p>
+            Eu criei esse site pra ver se consigo te conquistar
+            de algum jeito... (mas, se eu conseguir pelo menos
+            chamar sua atenção, já tá ótimo KKKKK) ❤️
+        </p>
+
+        <h2 style="color: #e75480; font-size: 21px;">
+            Plmds, aceita sair cmg 🥺
+        </h2>
+
+        <div class="buttons">
+            <button class="yes" onclick="accept()">
+                SIM ❤️
+            </button>
+
+            <button class="more" id="maybe"
+                onmouseenter="runAway('maybe')"
+                onclick="runAway('maybe')">
+                TALVEZ 🤔
+            </button>
+
+            <button class="more" id="no"
+                onmouseenter="runAway('no')"
+                onclick="runAway('no')">
+                NÃO 😅
+            </button>
+        </div>
+
+        <div id="message"></div>
     </div>
 
-    <p>
-        Eu criei esse site pra ver se consigo te conquistar
-        de algum jeito... (mas, se eu conseguir pelo menos
-        chamar sua atenção, já tá ótimo KKKKK) ❤️
-    </p>
+    <script>
+        function accept() {
+            document.getElementById("message").innerHTML =
+                "AAAAAA! ❤️ Agora só falta escolher o dia! 🥰";
+        }
 
-    <h2>Plmds, aceita sair cmg 🥹</h2>
+        function runAway(id) {
+            const button = document.getElementById(id);
 
-    <button class="yes" onclick="accept()">
-        SIM ❤️
-    </button>
+            button.style.position = "fixed";
+            button.style.zIndex = "10";
 
-    <button class="more" onclick="moreInfo()">
-        Quero saber mais 👀
-    </button>
+            const maxX = Math.max(
+                10,
+                window.innerWidth - button.offsetWidth - 10
+            );
 
-    <div id="response"></div>
-</div>
+            const maxY = Math.max(
+                10,
+                window.innerHeight - button.offsetHeight - 10
+            );
 
-<script>
-function accept() {
-    document.getElementById("response").innerHTML =
-    "AAAAAA! ❤️ Agora só falta escolher o dia! 🥰";
-}
+            const x = 10 + Math.random() * (maxX - 10);
+            const y = 10 + Math.random() * (maxY - 10);
 
-function moreInfo() {
-    document.getElementById("response").innerHTML =
-    "Prometo que sou mais legal pessoalmente KKKKK 💗";
-}
+            button.style.left = x + "px";
+            button.style.top = y + "px";
+        }
 
-function createHeart() {
-    const heart = document.createElement("div");
-    heart.className = "floating";
-    heart.innerHTML = Math.random() > 0.5 ? "❤️" : "💗";
-    heart.style.left = Math.random() * 100 + "vw";
-    heart.style.fontSize = (15 + Math.random() * 20) + "px";
-    heart.style.animationDuration = (5 + Math.random() * 5) + "s";
+        function createHeart() {
+            const heart = document.createElement("div");
 
-    document.body.appendChild(heart);
+            heart.className = "floating-heart";
+            heart.innerHTML = "❤️";
+            heart.style.left = Math.random() * 100 + "vw";
+            heart.style.animationDuration =
+                (5 + Math.random() * 5) + "s";
 
-    setTimeout(() => heart.remove(), 10000);
-}
+            document.body.appendChild(heart);
 
-setInterval(createHeart, 500);
-</script>
+            setTimeout(() => {
+                heart.remove();
+            }, 10000);
+        }
+
+        setInterval(createHeart, 700);
+    </script>
 
 </body>
 </html>
