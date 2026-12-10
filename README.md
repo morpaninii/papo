@@ -165,7 +165,7 @@
         </p>
 
         <p>
-            Tirar a cor de um suco de tomate é mais facil do que conversar com você
+            Você é tão linda que eu fico nervosa toda vez que vc manda msg, que na minha opnião tirar a cor de um suco de tomate é mais facil do que conversar com você
         </p>
 
         <p>
