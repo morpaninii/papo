@@ -70,7 +70,7 @@
             flex-wrap: wrap;
             gap: 12px;
             margin-top: 25px;
-            min-height: 50px;
+            min-height: 55px;
         }
 
         button {
@@ -86,11 +86,13 @@
         .yes {
             background: #e75480;
             color: white;
+            position: relative;
+            z-index: 2;
+            transition: transform 0.25s;
         }
 
         .yes:hover {
             background: #d63d6c;
-            transform: scale(1.07);
         }
 
         .more {
@@ -107,6 +109,8 @@
             font-weight: bold;
             margin-top: 25px;
             font-size: 18px;
+            line-height: 1.5;
+            min-height: 28px;
         }
 
         .floating-heart {
@@ -177,19 +181,15 @@
         </h2>
 
         <div class="buttons">
-            <button class="yes" onclick="accept()">
+            <button class="yes" id="yes" onclick="accept()">
                 SIM ❤️
             </button>
 
-            <button class="more" id="maybe"
-                onmouseenter="runAway('maybe')"
-                onclick="runAway('maybe')">
+            <button class="more" id="maybe" onclick="runAway('maybe')">
                 TALVEZ 🤔
             </button>
 
-            <button class="more" id="no"
-                onmouseenter="runAway('no')"
-                onclick="runAway('no')">
+            <button class="more" id="no" onclick="runAway('no')">
                 NÃO 😅
             </button>
         </div>
@@ -198,6 +198,8 @@
     </div>
 
     <script>
+        let clicks = 0;
+
         function accept() {
             document.getElementById("message").innerHTML =
                 "AAAAAA! ❤️ Agora só falta escolher o dia! 🥰";
@@ -205,7 +207,9 @@
 
         function runAway(id) {
             const button = document.getElementById(id);
+            const yesButton = document.getElementById("yes");
 
+            // Faz o botão clicado mudar de posição
             button.style.position = "fixed";
             button.style.zIndex = "10";
 
@@ -224,6 +228,22 @@
 
             button.style.left = x + "px";
             button.style.top = y + "px";
+
+            // Aumenta o botão SIM a cada tentativa
+            clicks++;
+
+            const tamanho = Math.min(1 + clicks * 0.12, 2.2);
+            yesButton.style.transform = "scale(" + tamanho + ")";
+
+            // Mensagem de acordo com o botão clicado
+            if (id === "no") {
+                document.getElementById("message").innerHTML =
+                    "Tem certeza?? 🤨<br>" +
+                    "Pensa direitinho, eu sou uma boa pessoa! 🥺";
+            } else {
+                document.getElementById("message").innerHTML =
+                    "Pensa direitinho, eu sou uma boa pessoa! 🥺";
+            }
         }
 
         function createHeart() {
