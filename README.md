@@ -165,16 +165,13 @@
         </p>
 
         <p>
-            É mais fácil tirar a cor de um suco de tomate
-            do que conversar com você, e é mais difícil ainda
-            conseguir sair com você
-            e te fazer sorrir é tão importante p mim quanto ter figurinhas é importante para você.
+            Tirar a cor de um suco de tomate é mais facil do que conversar com você
         </p>
 
         <p>
             Eu criei esse site pra ver se consigo te conquistar
             de algum jeito... (mas, se eu conseguir pelo menos
-            chamar sua atenção, já tá ótimo KKKKK) 
+            chamar sua atenção, já tá ótimo KKKKK) ❤️
         </p>
 
         <h2 style="color: #e75480; font-size: 21px;">
@@ -191,7 +188,7 @@
             </button>
 
             <button class="more" id="no" onclick="runAway('no')">
-                NÃO 💔
+                NÃO💔 
             </button>
         </div>
 
@@ -203,7 +200,7 @@
 
         function accept() {
             document.getElementById("message").innerHTML =
-                "Agradeço a sua resposta! Por favor, me fala logo o dia que você pode retirar o seu produto;
+                "Perfeito então, Pode me dizer quando vc está dispnivel ent?";
         }
 
         function runAway(id) {
@@ -267,4 +264,5 @@
     </script>
 
 </body>
+</html>
 </html>
