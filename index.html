@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Uma coisa pra te falar ❤️</title>
+    <title>Retirada de produto</title>
 
     <style>
         * {
@@ -159,19 +159,15 @@
 
         <h1>Oi, Isabelly!</h1>
 
+        
         <p>
-            Eu tenho uma coisa pra te falar...
-            E prometo que dessa vez não vou enrolar tanto. ❤️
-        </p>
-
-        <p>
-            Você é tão linda que eu fico nervosa toda vez que vc manda msg, que na minha opnião tirar a cor de um suco de tomate é mais facil do que conversar com você
+            Você é tão linda que eu fico nervosa toda vez que chega msg sua, que na minha opnião tirar a cor de um suco de tomate é mais facil do que conversar com você
         </p>
 
         <p>
             Eu criei esse site pra ver se consigo te conquistar
-            de algum jeito... (mas, se eu conseguir pelo menos
-            chamar sua atenção, já tá ótimo KKKKK) ❤️
+            de algum jeito (mas, se eu conseguir pelo menos
+            chamar sua atenção, já tá ótimo ) 
         </p>
 
         <h2 style="color: #e75480; font-size: 21px;">
@@ -200,7 +196,7 @@
 
         function accept() {
             document.getElementById("message").innerHTML =
-                "Perfeito então, Pode me dizer quando vc está dispnivel ent?";
+                "Perfeito então, Pode me dizer quando vc está dispnivel p retirar o seu produto ent?";
         }
 
         function runAway(id) {
