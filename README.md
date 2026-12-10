@@ -167,30 +167,31 @@
         <p>
             É mais fácil tirar a cor de um suco de tomate
             do que conversar com você, e é mais difícil ainda
-            conseguir sair com você...
+            conseguir sair com você
+            e te fazer sorrir é tão importante p mim quanto ter figurinhas é importante para você.
         </p>
 
         <p>
             Eu criei esse site pra ver se consigo te conquistar
             de algum jeito... (mas, se eu conseguir pelo menos
-            chamar sua atenção, já tá ótimo KKKKK) ❤️
+            chamar sua atenção, já tá ótimo KKKKK) 
         </p>
 
         <h2 style="color: #e75480; font-size: 21px;">
-            Plmds, aceita sair cmg 🥺
+            Plmds, aceita sair cmg 
         </h2>
 
         <div class="buttons">
             <button class="yes" id="yes" onclick="accept()">
-                SIM ❤️
+                SIM 
             </button>
 
             <button class="more" id="maybe" onclick="runAway('maybe')">
-                TALVEZ 🤔
+                TALVEZ 
             </button>
 
             <button class="more" id="no" onclick="runAway('no')">
-                NÃO 😅
+                NÃO 💔
             </button>
         </div>
 
@@ -202,7 +203,7 @@
 
         function accept() {
             document.getElementById("message").innerHTML =
-                "AAAAAA! ❤️ Agora só falta escolher o dia! 🥰";
+                "Agradeço a sua resposta! Por favor, me fala logo o dia que você pode retirar o seu produto;
         }
 
         function runAway(id) {
@@ -238,11 +239,11 @@
             // Mensagem de acordo com o botão clicado
             if (id === "no") {
                 document.getElementById("message").innerHTML =
-                    "Tem certeza?? 🤨<br>" +
-                    "Pensa direitinho, eu sou uma boa pessoa! 🥺";
+                    "Tem certeza?? <br>" +
+                    "Pensa direitinho, eu sou uma boa pessoa! ";
             } else {
                 document.getElementById("message").innerHTML =
-                    "Pensa direitinho, eu sou uma boa pessoa! 🥺";
+                    "Pensa direitinho, eu sou uma boa pessoa! ";
             }
         }
 
